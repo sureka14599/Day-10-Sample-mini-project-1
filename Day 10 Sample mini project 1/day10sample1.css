@@ -1,0 +1,32 @@
+ body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 40px;
+  }
+
+  #dragImage {
+    width: 120px;
+    height: 120px;
+    cursor: grab;
+    border: 2px solid #4CAF50;
+    border-radius: 10px;
+  }
+
+  #dropArea {
+    width: 250px;
+    height: 250px;
+    border: 3px dashed #555;
+    border-radius: 10px;
+    margin: 50px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    font-size: 18px;
+  }
+
+  #dropArea.hover {
+    background-color: #e3f2fd;
+    border-color: #2196F3;
+    color: #2196F3;
+  }
